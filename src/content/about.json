@@ -1,0 +1,93 @@
+{
+  "meta": {
+    "title": "About, Carmina's Curry",
+    "description": "Carmina's Curry is a Goan curry brand built around six masala recipes. Founded by Marisa, Jude, and Auntie Carmina to keep real Goan cooking honest as it scales.",
+    "ogImage": "/images/og-about.jpg"
+  },
+  "hero": {
+    "eyebrow": "WHO WE ARE",
+    "title": "A Goan curry brand, built on real recipes.",
+    "subtitle": "Carmina's Curry was founded to keep Goan cooking honest. Six curry masalas drawn from Auntie Carmina's home kitchen, served as build your own bowls, with the same recipe and the same standard at every location.",
+    "image": {
+      "src": "/images/about-team.jpg",
+      "alt": "The founders of Carmina's Curry, standing outside the green door of the first outlet"
+    }
+  },
+  "values": {
+    "title": "Four things we won't compromise on.",
+    "items": [
+      {
+        "title": "Today's food, today.",
+        "body": "Curry pots start before opening, finish through the day. Nothing sits overnight (except the Vindaloo masala, which is supposed to). What's left at close goes home with the team. Tomorrow we start fresh.",
+        "color": "saffron"
+      },
+      {
+        "title": "Fair prices, plain bills.",
+        "body": "Our pricing reflects what the food actually costs to make, with a small honest margin. No service charges, no mystery line items, no upcharge for a bigger appetite. The chalkboard number is the counter number.",
+        "color": "yellow"
+      },
+      {
+        "title": "Same masala, every outlet.",
+        "body": "The six curry recipes don't change as we grow. Every cook in every Carmina's Curry trains in our outlet first, takes home the recipe binder, and sources to the same standard. The bowl in Pune should taste like the bowl in Verna.",
+        "color": "forest"
+      },
+      {
+        "title": "Open every day, 10 to 10.",
+        "body": "No weekly off, no shutters at festival time, no surprise closures. Working people deserve a hot lunch on Tuesday and a hot dinner on Sunday. We're open when you need us.",
+        "color": "saffron"
+      }
+    ]
+  },
+  "team": {
+    "title": "The founders.",
+    "body": "Carmina's Curry is run by three people who together hold the recipes, the kitchen, and the brand. They train every cook and front-of-house lead in the system, and visit every new location during launch.",
+    "members": [
+      {
+        "name": "Auntie Carmina",
+        "role": "Founder · Recipes",
+        "bio": "The six curry masalas on our menu are her home recipes, written down and refined for service. She still tastes the curry every Saturday morning. If she nods, it's good. If she shakes her head, we start again.",
+        "avatar": {
+          "src": "/images/team-carmina.jpg",
+          "alt": "Auntie Carmina, founder and recipes"
+        },
+        "photoCaption": "Carmina, Panjim, circa 1964"
+      },
+      {
+        "name": "Marisa Fernandes-D'Costa",
+        "role": "Co-founder · Head of Kitchen",
+        "bio": "Cooked in her family's kitchen growing up, then five years in a hotel kitchen in Bangalore. Heads recipe quality across all locations and trains every new cook in the system.",
+        "avatar": {
+          "src": "/images/team-marisa.jpg",
+          "alt": "Marisa Fernandes-D'Costa, co-founder and head of kitchen"
+        }
+      },
+      {
+        "name": "Jude D'Costa",
+        "role": "Co-founder · Head of Operations",
+        "bio": "Runs counter operations, customer experience, and franchise partnerships. The touch point for partners during launch and the months after.",
+        "avatar": {
+          "src": "/images/team-jude.jpg",
+          "alt": "Jude D'Costa, co-founder and head of operations"
+        }
+      }
+    ]
+  },
+  "pressQuote": {
+    "quote": "Real food. Cooked to perfection. Sold fairly. We won't promise more than that, and we won't deliver less.",
+    "source": "What we cook for"
+  },
+  "finalCta": {
+    "title": "Come and meet us.",
+    "body": "Carmina's Curry serves from Verna, Goa. The green door, the open glass front, and one of us at the counter. That's the easiest way to understand what we do.",
+    "primaryCta": {
+      "label": "Visit our outlet",
+      "href": "/contact",
+      "variant": "primary"
+    },
+    "secondaryCta": {
+      "label": "Run a Carmina's",
+      "href": "/franchise",
+      "variant": "ghost"
+    }
+  }
+}

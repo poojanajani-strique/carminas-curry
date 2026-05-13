@@ -1,0 +1,165 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&display=swap");
+@import "tailwindcss";
+
+/* ── Brand fonts: Cabinest (display) + Campaign Sans Serif (secondary) ── */
+@font-face {
+  font-family: "Cabinest";
+  src: url("/fonts/Cabinest-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Campaign Sans Serif";
+  src: url("/fonts/CampaignSansSerif.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ── Saladify-template design tokens, applied to Carmina's Curry ─────── */
+@theme {
+  /* Canvas */
+  --color-cream: #fff2e6;          /* primary canvas — never pure white */
+  --color-paper: #ffffff;          /* card surface on top of cream */
+  --color-ink: #000000;             /* primary text */
+  --color-ink-soft: #221e1b;        /* body / secondary text */
+  --color-mute: #767676;            /* tertiary / meta */
+  --color-rule: #d3d2d1;            /* hairline border */
+
+  /* Multi-color brand palette (full-bleed section blocks, chips) */
+  --color-lime: #dbf786;
+  --color-grass: #9bca3f;
+  --color-forest: #123a14;
+  --color-pink: #ef98c1;
+  --color-saffron: #fc612d;
+  --color-yellow: #ffde18;
+  --color-sky: #98d1f9;
+  --color-cream-deep: #f1f2de;
+
+  /* Border-radius scale (saladify) */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 100px;
+  --radius-chip: 50px;
+
+  /* Type scale — brand fonts */
+  --font-display: "Cabinest", "Playfair Display", Georgia, serif;
+  --font-secondary: "Campaign Sans Serif", "Cabinest", system-ui, sans-serif;
+  --font-body: "Playfair Display", Georgia, serif;
+
+  /* Animation */
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ── Base ─────────────────────────────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+html, body { margin: 0; padding: 0; }
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.65;
+  font-weight: 400;
+}
+
+::selection { background: var(--color-yellow); color: var(--color-ink); }
+
+img, video { max-width: 100%; height: auto; display: block; }
+
+/* ── Display headings (Cabinest — curly decorative serif) ─────────────── */
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.02;
+}
+
+/* ── Secondary display (Campaign Sans Serif) ─────────────────────────── */
+.font-secondary {
+  font-family: var(--font-secondary);
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+
+/* ── Pill button base ────────────────────────────────────────────────── */
+.btn-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 16px 28px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-secondary);
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 13px;
+  line-height: 1;
+  transition: transform 200ms var(--ease-out-soft),
+              background-color 200ms var(--ease-out-soft),
+              color 200ms var(--ease-out-soft);
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.btn-pill:hover { transform: translateY(-1px) scale(1.02); }
+.btn-pill:active { transform: translateY(0) scale(0.99); }
+
+/* ── Card on cream ───────────────────────────────────────────────────── */
+.card-paper {
+  background: var(--color-paper);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-rule);
+}
+
+/* ── Section reveal (CSS-driven so we limit Motion wrappers) ─────────── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up {
+  animation: fadeUp 700ms var(--ease-out-soft) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ── Marquee for menu/specials strip ─────────────────────────────────── */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+  will-change: transform;
+  /* Pause when off-screen — saves GPU when user is far below the marquee */
+  animation-play-state: running;
+}
+.animate-marquee:hover { animation-play-state: paused; }
+
+/* ── content-visibility opt-in via .lazy-paint class ─────────────────── */
+/* Apply this class to long, image-heavy sections that benefit from being
+   skipped while off-screen. Avoid on the global `section` selector — that
+   broke full-page screenshots and Lighthouse audits in our last build. */
+.lazy-paint {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 720px;
+}
+
+/* ── Wavy divider used between sections ──────────────────────────────── */
+.wave-bottom {
+  -webkit-mask-image: radial-gradient(circle at 16px 100%, transparent 16px, #000 16px);
+  mask-image: radial-gradient(circle at 16px 100%, transparent 16px, #000 16px);
+}

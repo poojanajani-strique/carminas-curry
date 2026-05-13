@@ -1,0 +1,120 @@
+{
+  "brand": {
+    "name": "Carmina's Curry",
+    "tagline": "Hot food, real food, no fuss."
+  },
+  "nav": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "Menu",
+      "href": "/menu"
+    },
+    {
+      "label": "Our Story",
+      "href": "/story"
+    },
+    {
+      "label": "Franchise",
+      "href": "/franchise"
+    },
+    {
+      "label": "Visit",
+      "href": "/contact"
+    }
+  ],
+  "cta": {
+    "label": "Call us",
+    "href": "tel:+918788301957",
+    "variant": "primary"
+  },
+  "footer": {
+    "about": "A build your own curry bowl shop. Pick a carb, a curry, and a protein. We cook each bowl fresh, plate it in five minutes, and serve it hot at fair prices. Real Goan recipes, real ingredients, no shortcuts.",
+    "address": "Plot L-89, Phase 2-E, Verna Industrial Estate, Verna, Goa 403722",
+    "phone": "+91 87883 01957",
+    "whatsapp": "+91 87883 01957",
+    "email": "info@carminascurry.com",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/carminascurry/"
+      },
+      {
+        "label": "WhatsApp",
+        "href": "https://wa.me/918788301957"
+      },
+      {
+        "label": "Zomato",
+        "href": "https://www.zomato.com/goa/carminas-curry-5-verna"
+      },
+      {
+        "label": "Swiggy",
+        "href": "https://www.swiggy.com/city/central-goa/carminas-curry-sou-verna-rest1357095"
+      }
+    ],
+    "columns": [
+      {
+        "title": "Eat",
+        "links": [
+          {
+            "label": "The Menu",
+            "href": "/menu"
+          },
+          {
+            "label": "Order on Zomato",
+            "href": "https://www.zomato.com/goa/carminas-curry-5-verna"
+          },
+          {
+            "label": "Order on Swiggy",
+            "href": "https://www.swiggy.com/city/central-goa/carminas-curry-sou-verna-rest1357095"
+          },
+          {
+            "label": "Call us",
+            "href": "tel:+918788301957"
+          }
+        ]
+      },
+      {
+        "title": "Know Us",
+        "links": [
+          {
+            "label": "Our Story",
+            "href": "/story"
+          },
+          {
+            "label": "About the team",
+            "href": "/about"
+          },
+          {
+            "label": "Run a Carmina's (franchise)",
+            "href": "/franchise"
+          }
+        ]
+      },
+      {
+        "title": "Talk to Us",
+        "links": [
+          {
+            "label": "Call",
+            "href": "tel:+918788301957"
+          },
+          {
+            "label": "WhatsApp",
+            "href": "https://wa.me/918788301957"
+          },
+          {
+            "label": "Send a Message",
+            "href": "/contact#form"
+          },
+          {
+            "label": "Large Takeaway Orders",
+            "href": "/contact#form"
+          }
+        ]
+      }
+    ],
+    "legal": "© 2026 Carmina's Curry, a brand of Fatorda Foods Pvt Ltd. Cooked daily. Sold honestly."
+  }
+}

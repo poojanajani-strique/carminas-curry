@@ -1,0 +1,312 @@
+{
+  "meta": {
+    "title": "Carmina's Curry, Verna Industrial Estate, Goa",
+    "description": "Goan curries cooked to perfection, served with rice or poee, with the protein you choose. Our first outlet at Verna Industrial Estate. Open every day.",
+    "ogImage": "/images/og-default.jpg"
+  },
+  "hero": {
+    "eyebrow": "",
+    "title": "Lip smacking food for hungry peeps.",
+    "subtitle": "Build your own Goan bowl. Pick a carb, pick a curry, pick a protein. Six masalas cooked to perfection through the day, real recipes, real ingredients, fair prices.",
+    "primaryCta": {
+      "label": "See the menu",
+      "href": "/menu",
+      "variant": "primary"
+    },
+    "secondaryCta": {
+      "label": "WhatsApp us",
+      "href": "https://wa.me/918788301957",
+      "variant": "ghost"
+    },
+    "image": {
+      "src": "/images/hero-main.jpg",
+      "alt": "The Carmina's Curry storefront at Plot L 89, Phase 2-E, Verna Industrial Estate. Red wordmark sign on a white kitchen front, with the open glass counter and bougainvilleas at the entrance."
+    }
+  },
+  "marquee": {
+    "items": [
+      "CaCu Bowl",
+      "Chicken Cafreal",
+      "Prawn Xacuti",
+      "Paneer Makhani",
+      "Jackfruit Vindaloo",
+      "Mushroom Ambotik",
+      "Mixed Veg Chettinad",
+      "Ros Omelette",
+      "Bhaji Pao Sukhi",
+      "Samosa",
+      "Sarbat Kokum",
+      "Cutting Chai",
+      "Plum Cake",
+      "Serradura"
+    ]
+  },
+  "whatWeDo": {
+    "eyebrow": "WHAT WE COOK",
+    "title": "A short list, cooked to perfection. Every plate, every day.",
+    "body": "Our full spectrum menu covers short plates, meal bowls, desserts and cold & hot beverages.",
+    "cards": [
+      {
+        "icon": "pot",
+        "title": "Curries cooked to perfection",
+        "body": "Cafreal, Xacuti, Ambotik, Vindaloo, Chettinad, Makhani. Each one with its own distinct flavour. Started early, finished by the time the first bowl goes out.",
+        "color": "saffron"
+      },
+      {
+        "icon": "leaf",
+        "title": "Choose your protein",
+        "body": "Prawn and Chicken for the meat eaters. Mushroom, Paneer, Mixed Veg, and Jackfruit for everyone else. Pick what you want, we cook it for you.",
+        "color": "yellow"
+      },
+      {
+        "icon": "fire",
+        "title": "Hot when it leaves the kitchen",
+        "body": "Curry sits in steel pots on a low flame, not under a heat lamp. Rice cooked in batches. If it isn't hot, we don't serve it. Simple.",
+        "color": "forest"
+      },
+      {
+        "icon": "clock",
+        "title": "Quick service for busy people",
+        "body": "Most bowls go out in five minutes. Our regulars know we don't waste your lunch break. In, fed, out, back to business.",
+        "color": "saffron"
+      },
+      {
+        "icon": "rupee",
+        "title": "Fair Prices, Simple Billing",
+        "body": "What you pay is what you eat. No service charge, no mystery taxes. Auntie wouldn't stand for it and neither do we.",
+        "color": "yellow"
+      },
+      {
+        "icon": "spoon",
+        "title": "Dine In. Takeaway. Home delivery.",
+        "body": "Our customer is King! You decide if you want to come in, takeaway or order online. We cater to all your needs.",
+        "color": "forest"
+      }
+    ]
+  },
+  "featuredDishes": {
+    "eyebrow": "POPULAR BOWLS",
+    "title": "Bowls our regulars order again and again.",
+    "body": "While the Cacu Bowl is a build-your-own exercise, here  are the combinations our regular customers order most. Hot favourites!",
+    "items": [
+      {
+        "name": "Chicken Cafreal Bowl",
+        "price": "",
+        "spice": "medium",
+        "description": "Bright green Cafreal masala (coriander, mint, ginger, chilli) with chicken. Comes with onion and lime salad. The house favourite.",
+        "image": {
+          "src": "/images/dish-cafreal.jpg",
+          "alt": "Chicken cafreal bowl with rice and salad"
+        },
+        "veg": false
+      },
+      {
+        "name": "Prawn Xacuti Bowl",
+        "price": "",
+        "spice": "hot",
+        "description": "Roasted coconut and dry red chilli Xacuti masala with tiger prawns. Strong, smoky, served on poee. Not for first dates.",
+        "image": {
+          "src": "/images/dish-xacuti.jpg",
+          "alt": "Prawn xacuti bowl with poee"
+        },
+        "veg": false
+      },
+      {
+        "name": "Paneer Makhani Bowl",
+        "price": "",
+        "spice": "mild",
+        "description": "Tomato butter Makhani with hand cut paneer. Mild, gentle, the bowl we make for kids and anyone who can't take heat.",
+        "image": {
+          "src": "/images/dish-caldine.jpg",
+          "alt": "Paneer makhani bowl with rice"
+        },
+        "veg": true
+      },
+      {
+        "name": "Jackfruit Vindaloo Bowl",
+        "price": "",
+        "spice": "hot",
+        "description": "Canacona chilli and palm vinegar Vindaloo with raw jackfruit. Sharp, sour, fully vegetarian, and meatier than meat eaters expect.",
+        "image": {
+          "src": "/images/dish-balchao.jpg",
+          "alt": "Jackfruit vindaloo bowl"
+        },
+        "veg": true
+      },
+      {
+        "name": "Mushroom Ambotik Bowl",
+        "price": "",
+        "spice": "hot",
+        "description": "Sour and hot Ambotik (kokum, vinegar, Canacona chilli) with button mushrooms. The bowl that wakes you up after a long shift.",
+        "image": {
+          "src": "/images/dish-fish-curry.jpg",
+          "alt": "Mushroom ambotik bowl"
+        },
+        "veg": true
+      },
+      {
+        "name": "Mixed Veg Chettinad Bowl",
+        "price": "",
+        "spice": "hot",
+        "description": "Chettinad curry (black pepper, fennel, star anise) with mixed seasonal vegetables. Deep, peppery. We cook it the same way we cook the Goan curries.",
+        "image": {
+          "src": "/images/dish-sorpotel.jpg",
+          "alt": "Mixed veg chettinad bowl"
+        },
+        "veg": true
+      }
+    ],
+    "cta": {
+      "label": "See the full menu",
+      "href": "/menu",
+      "variant": "primary"
+    }
+  },
+  "howItWorks": {
+    "eyebrow": "HOW IT GOES",
+    "title": "From the door to a hot plate in about five minutes.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Walk in",
+        "body": "Twenty seats inside. We don't take reservations, the outlet runs first come first served. Walk in, grab a table, eat. If we're full at lunch, the wait is rarely more than ten minutes."
+      },
+      {
+        "number": "02",
+        "title": "Order from the board",
+        "body": "The full menu is on the wall. Tell us your carb, your curry, your protein. We won't ask twice."
+      },
+      {
+        "number": "03",
+        "title": "Pay at the Counter",
+        "body": "Cash, UPI, card. Whatever you have, that's fine. Come back tomorrow."
+      },
+      {
+        "number": "04",
+        "title": "We plate. You eat.",
+        "body": "Curries sit ready in pots. Rice is fresh. We plate it, hand it over, and you sit. No waiters hovering."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "OUR VISION",
+    "title": "Preserving authentic cuisine, one curry at a time.",
+    "body": "Carmina's Curry was built to keep real cooking alive in a country that often dilutes it. Carmina's curry list (Cafreal, Xacuti, Ambotik, Vindaloo, Chettinad, Makhani) is hand ground every morning, cooked properly, and served as build your own bowls. Our work is to make sure these recipes don't get watered down for scale, that they stay honest as we grow.",
+    "pullQuote": "We are all about honesty, integrity and authencity. We simply make sure that the food on your plate is the food it should be.",
+    "image": {
+      "src": "/images/story-carmina.jpg",
+      "alt": "Hands stirring a pot of Cafreal masala"
+    },
+    "cta": {
+      "label": "Read our story",
+      "href": "/story",
+      "variant": "primary"
+    }
+  },
+  "testimonials": {
+    "eyebrow": "WHAT WE PROMISE",
+    "title": "Three things we won't compromise on.",
+    "items": [
+      {
+        "quote": "Goan home recipes, not invented for a menu. The masalas are real, written down, tested again. We didn't simplify any of them to fit a quick service format.",
+        "name": "01",
+        "role": "Recipes",
+        "avatar": {
+          "src": "/images/avatar-lakshmi.jpg",
+          "alt": "Rule card 01"
+        }
+      },
+      {
+        "quote": "Fair prices, plain bill. What you pay is what you eat. No service charge, no mystery taxes. The number you see on the board is the number you pay at the counter.",
+        "name": "02",
+        "role": "Price",
+        "avatar": {
+          "src": "/images/avatar-ramesh.jpg",
+          "alt": "Rule card 02"
+        }
+      },
+      {
+        "quote": "Open every day, 10 to 10. Through the monsoon, through Diwali, through Christmas Eve. Walk in, sit down, eat well. We're here because you are.",
+        "name": "03",
+        "role": "Open",
+        "avatar": {
+          "src": "/images/avatar-glenda.jpg",
+          "alt": "Rule card 03"
+        }
+      }
+    ]
+  },
+  "visit": {
+    "eyebrow": "OUR LOCATIONS",
+    "title": "Verna, Goa. More on the way.",
+    "body": "Carmina's Curry currently serves from Verna Industrial Estate. We're opening more locations across Goa and rest of India. In other countries, we will use a franchising model, If you'd like to run one in your country or city, please connect with us on the Franchise page.",
+    "address": "Plot L 89, Phase 2 E, Verna Industrial Estate, Verna, Goa 403722",
+    "phone": "+91 87883 01957",
+    "hours": [
+      {
+        "day": "Every day",
+        "time": "10:00 AM to 10:00 PM"
+      },
+      {
+        "day": "Open 365 days",
+        "time": "Through monsoon, festivals, and Christmas"
+      },
+      {
+        "day": "Saturday special",
+        "time": "Plum cake fresh out of the oven, 4pm"
+      }
+    ],
+    "image": {
+      "src": "/images/visit-storefront.jpg",
+      "alt": "The Carmina's Curry storefront at Plot L 89, Verna Industrial Estate"
+    }
+  },
+  "faq": {
+    "eyebrow": "QUESTIONS WE GET",
+    "title": "Things people keep asking.",
+    "items": [
+      {
+        "q": "Do you take reservations?",
+        "a": "No. The outlet runs on walk ins, first come first served. There's almost always a table; if we're full at lunch, the wait is rarely more than ten minutes. Want to skip the queue? Order takeaway on Swiggy or Zomato, or call ahead and pick up at the counter."
+      },
+      {
+        "q": "Can I order on Swiggy or Zomato?",
+        "a": "Yes, both. The curry is best in our shop, but the packaging holds heat for fifteen minutes after pickup."
+      },
+      {
+        "q": "Is everything spicy?",
+        "a": "The spice levels are indicative. Most dishes will not burn you. The spiciest curries are the Chettinad and the Vindaloo. Best to have a cool drink handy."
+      },
+      {
+        "q": "Do you have anything for kids?",
+        "a": "A small Paneer Makhani bowl on rice. A small bhaji pao. A bottle of chaas. Mild, filling, and gentle on small stomachs. No nuggets and chips here."
+      },
+      {
+        "q": "I'm vegetarian. Is there enough for me?",
+        "a": "Yes. Pick mushroom, paneer, mixed veg, or jackfruit as your protein and you've got plenty of bowl combinations. Plus all the bhaji pao, sandwiches, samosa, sweets, and beverages."
+      },
+      {
+        "q": "Do you cater for parties?",
+        "a": "Coming soon."
+      },
+      {
+        "q": "Are you open during monsoon? Festivals?",
+        "a": "Every single day, 10 AM to 10 PM. We open through the monsoon, through Diwali, through Christmas Eve. The only exception is the few hours we close to attend a family wedding. We put a paper sign on the door."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Come hungry. Leave full. Come back tomorrow.",
+    "body": "We're open from 10 in the morning to 10 at night, every day. The rice will be on, the curry will be hot, and there's a chair waiting.",
+    "primaryCta": {
+      "label": "Get directions",
+      "href": "/contact",
+      "variant": "primary"
+    },
+    "secondaryCta": {
+      "label": "Call us",
+      "href": "tel:+918788301957",
+      "variant": "ghost"
+    }
+  }
+}

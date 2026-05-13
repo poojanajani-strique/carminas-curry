@@ -1,0 +1,369 @@
+{
+  "meta": {
+    "title": "Menu, Carmina's Curry, Verna Industrial Estate, Goa",
+    "description": "Build your own CaCu Bowl. Pick a carb, a curry, a protein. Plus small plates, real chai, cold drinks, and Goan Portuguese desserts. Open 10 AM to 10 PM.",
+    "ogImage": "/images/og-menu.jpg"
+  },
+  "hero": {
+    "eyebrow": "THE MENU",
+    "title": "Pick a carb. Pick a curry. Pick a protein. Eat well.",
+    "subtitle": "Curries, carbs and proteins mashed well into bowls, sandwiches and small plates. Two carbs. A handful of proteins, four of them vegetarian. Build your bowl the way you like it. Plus small plates and snacks all day. Prices include everything. No service charge, no surprises.",
+    "image": {
+      "src": "/images/menu-hero-spread.jpg",
+      "alt": "A spread of CaCu bowls, small plates, and chai on a wooden table"
+    }
+  },
+  "cacuBowl": {
+    "eyebrow": "THE CACU BOWL",
+    "title": "Make your own bowl.",
+    "body": "Pick one from each column. We cook it fresh and plate it in under five minutes. Built for the way you eat, with the protein you actually want.",
+    "callout": "Choose any one Carb, Curry & Protein. Make Your Own Bowl.",
+    "columns": [
+      {
+        "heading": "CARB",
+        "color": "yellow",
+        "options": [
+          {
+            "name": "Rice",
+            "note": "Goan red rice",
+            "veg": true
+          },
+          {
+            "name": "Poee",
+            "note": "Goan whole wheat pocket bread",
+            "veg": true
+          }
+        ]
+      },
+      {
+        "heading": "CURRY",
+        "color": "saffron",
+        "options": [
+          {
+            "name": "Xacuti",
+            "note": "Roasted coconut and dry red chilli",
+            "veg": true
+          },
+          {
+            "name": "Ambotik",
+            "note": "sour and hot, kokum and chilli",
+            "veg": true
+          },
+          {
+            "name": "Vindaloo",
+            "note": "Kashmiri chilli and palm vinegar",
+            "veg": true
+          },
+          {
+            "name": "Cafreal",
+            "note": "Green masala. Coriander, mint, chilli",
+            "veg": true
+          },
+          {
+            "name": "Chettinad",
+            "note": "South Indian, peppery, deep",
+            "veg": true
+          },
+          {
+            "name": "Makhani",
+            "note": "Tomato butter, mild, gentle",
+            "veg": true
+          }
+        ]
+      },
+      {
+        "heading": "PROTEIN",
+        "color": "forest",
+        "options": [
+          {
+            "name": "Prawn",
+            "veg": false
+          },
+          {
+            "name": "Chicken",
+            "veg": false
+          },
+          {
+            "name": "Mixed Veg",
+            "veg": true
+          },
+          {
+            "name": "Mushroom",
+            "veg": true
+          },
+          {
+            "name": "Paneer",
+            "veg": true
+          },
+          {
+            "name": "Jackfruit",
+            "veg": true
+          }
+        ]
+      }
+    ],
+    "curryDetails": [
+      {
+        "name": "Xacuti",
+        "spice": "medium",
+        "flavor": "Roasted Coconut. Smoky, aromatic, thick and beautifully balanced."
+      },
+      {
+        "name": "Ambotik",
+        "spice": "medium",
+        "flavor": "Tangy and sour. Mildly spiced. Light. Traditionally paired with seafood."
+      },
+      {
+        "name": "Vindaloo",
+        "spice": "medium",
+        "flavor": "Vinegar-forward. Garlicky. Spicy. Bright red. "
+      },
+      {
+        "name": "Cafreal",
+        "spice": "mild",
+        "flavor": "Herby. Fresh tasting with coriander. Pairs well with poultry,"
+      },
+      {
+        "name": "Chettinad",
+        "spice": "hot",
+        "flavor": "Pepper-first. Curry leaves. Spicy! Layered and rich."
+      },
+      {
+        "name": "Makhani",
+        "spice": "mild",
+        "flavor": "Tomato. Buttery. Rich. Mildly spiced. Smooth and genuinely soothing."
+      }
+    ]
+  },
+  "categories": [
+    {
+      "slug": "small-plates",
+      "name": "Small Plates",
+      "color": "yellow",
+      "body": "Breakfast and All Day Dining. For all those small cravings.",
+      "items": [
+        {
+          "name": "Sukhi Bhaji Pao",
+          "price": "",
+          "description": "Dry potato and onions. Very lightly spiced. Comfort food for the soul.",
+          "spice": "mild"
+        },
+        {
+          "name": "Patal Bhaji Pao",
+          "price": "",
+          "description": "Gravy style sprouts, peas and beans. The poee soaks it up!",
+          "spice": "mild"
+        },
+        {
+          "name": "Seasonal Bhaji Pao",
+          "price": "",
+          "description": "Alsande, Tambdi or whatever else the season throws up. Paired with poee.",
+          "spice": "mild"
+        },
+        {
+          "name": "Ros Omelette",
+          "price": "",
+          "description": "Masala omelette drowned in a chicken xacuti gravy. Perfect cure for hangovers, post-shift and wild nights.",
+          "spice": "medium"
+        },
+        {
+          "name": "Samosa",
+          "price": "",
+          "description": "Crisp samosas served with Carmina's legendary sauces.  Piping hot!",
+          "spice": "mild"
+        },
+        {
+          "name": "Mushroom Sandwich",
+          "price": "",
+          "description": "Sauteed curried mushrooms, onions and tomatoes in a toasted poee pocket.",
+          "spice": "mild"
+        },
+        {
+          "name": "Paneer Sandwich",
+          "price": "",
+          "description": "Fresh paneer makhani, tomato, onions. Grilled poee.",
+          "spice": "mild"
+        },
+        {
+          "name": "Chicken Sandwich",
+          "price": "",
+          "description": "Chicken cafreal, onion, lime, onions. Toasted poee.",
+          "spice": "medium",
+          "veg": false
+        },
+        {
+          "name": "Prawn Sandwich",
+          "price": "",
+          "description": "Prawn vindaloo style, onion and lime. Grilled poee.",
+          "spice": "hot",
+          "veg": false
+        },
+        {
+          "name": "French Fries (Small)",
+          "price": "",
+          "description": "Hand cut, fried twice, salt and a dusting of black pepper. Side dish or snack.",
+          "spice": "none"
+        },
+        {
+          "name": "French Fries (Large)",
+          "price": "",
+          "description": "Hand cut, fried twice, salt and a dusting of black pepper. For hungry peeps!",
+          "spice": "none"
+        }
+      ]
+    },
+    {
+      "slug": "hot-beverages",
+      "name": "Hot Beverages",
+      "color": "cream-deep",
+      "body": "",
+      "items": [
+        {
+          "name": "Masala / Ginger Tea",
+          "price": "",
+          "description": "Cutting style. Half glass, strong, with masala or fresh ginger crushed in. Tell us which.",
+          "spice": "none"
+        },
+        {
+          "name": "Elaichi / Lemongrass Tea",
+          "price": "",
+          "description": "Lighter brew. Cardamom for the heat, lemongrass for the rain. Pick one.",
+          "spice": "none"
+        },
+        {
+          "name": "Filter Coffee",
+          "price": "",
+          "description": "South Indian filter coffee, brewed slow decoction. Strong, milky, the way it should be.",
+          "spice": "none"
+        }
+      ]
+    },
+    {
+      "slug": "cold-beverages",
+      "name": "Cold Beverages",
+      "color": "forest",
+      "body": "House made coolers and fresh coconut water, served cold all day.",
+      "items": [
+        {
+          "name": "Coconut Water",
+          "price": "",
+          "description": "Fresh tender coconut, opened at the counter. Eat the malai with a spoon when you're done.",
+          "spice": "none",
+          "tag": "Fresh"
+        },
+        {
+          "name": "Kokum Sarbat",
+          "price": "",
+          "description": "Pink kokum and jaggery cooler. Cold. Settles the stomach after a hot curry.",
+          "spice": "none",
+          "tag": "House made"
+        },
+        {
+          "name": "Amla Sarbat",
+          "price": "",
+          "description": "Salty and sweet amla cooler. Acquired taste. The regulars swear by it in the summer.",
+          "spice": "none",
+          "tag": "House made"
+        },
+        {
+          "name": "Shikanji Sarbat",
+          "price": "",
+          "description": "Old school spiced lemon and cumin cooler. The drink your grandma used to make.",
+          "spice": "none",
+          "tag": "House made"
+        },
+        {
+          "name": "Chaas",
+          "price": "",
+          "description": "Buttermilk with cumin, ginger, fresh coriander. Served cold.",
+          "spice": "none",
+          "tag": "House made"
+        },
+        {
+          "name": "Bottled Water",
+          "price": "",
+          "description": "500ml. Sealed. Pricing on the in store menu, no surprise charges.",
+          "spice": "none"
+        }
+      ]
+    },
+    {
+      "slug": "desserts",
+      "name": "Desserts",
+      "color": "saffron",
+      "body": "",
+      "items": [
+        {
+          "name": "Gulab Jamun",
+          "price": "",
+          "description": "Two warm dumplings in cardamom and rose syrup. Soft middle, no graininess.",
+          "spice": "none"
+        },
+        {
+          "name": "Ras Malai",
+          "price": "",
+          "description": "Two soft chenna patties in saffron and pistachio milk. Cold. Makes the day better.",
+          "spice": "none"
+        },
+        {
+          "name": "Moong Dal Halwa",
+          "price": "",
+          "description": "Cooked to perfection with ghee, cardamom, almonds. Heavy. Best with a small coffee.",
+          "spice": "none"
+        },
+        {
+          "name": "Gajjar Halwa",
+          "price": "",
+          "description": "Carrot halwa with full fat milk and ghee. Winter dish. We make it year round, monsoon especially.",
+          "spice": "none"
+        },
+        {
+          "name": "Brownie",
+          "price": "",
+          "description": "Dense, fudgy, cocoa dark. Made in our oven, not a packet mix.",
+          "spice": "none",
+          "tag": "Contains egg"
+        },
+        {
+          "name": "Brownie with Mangaad",
+          "price": "",
+          "description": "Brownie topped with a dollop of mangaad (cured and spiced mango fruit marmalade).",
+          "spice": "none",
+          "tag": "Contains egg"
+        },
+        {
+          "name": "Serradura",
+          "price": "",
+          "description": "Traditional pudding with biscuit. Creamy. Dreamy. Served Cold.",
+          "spice": "none",
+          "tag": "Contains egg"
+        },
+        {
+          "name": "Serradura with Mango",
+          "price": "",
+          "description": "Serradura with a layer of mango puree and fresh mango slices. All year round.",
+          "spice": "none",
+          "tag": "Contains egg"
+        },
+        {
+          "name": "Serradura with Blueberry",
+          "price": "",
+          "description": "Serradura with blueberry compote and fresh blueberries. Tart against the cream.",
+          "spice": "none",
+          "tag": "Contains egg"
+        },
+        {
+          "name": "Plum Cake",
+          "price": "",
+          "description": "Traditional Christmas cake. Rehydrated raisins. Moist and deliciously dense.",
+          "spice": "none",
+          "tag": "Contains egg"
+        }
+      ]
+    }
+  ],
+  "finalCta": {
+    "title": "Hungry, kya? Come!",
+    "body": "We're open every day, 10 am to 10 pm. Walk in. Takeaway, Order online. No reservations."
+  }
+}

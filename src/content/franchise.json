@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "Franchise. Carmina's Curry",
+    "description": "Want to bring Carmina's Curry to your city? Read what we expect, what we offer, and apply with the form below. We pick partners carefully, not quickly.",
+    "ogImage": "/images/og-default.jpg"
+  },
+  "hero": {
+    "eyebrow": "PARTNERSHIP. APPLY TO RUN AN OUTLET",
+    "title": "Open a Carmina's Curry where you live.",
+    "subtitle": "Our first outlet is open in Goa. Mumbai launches in 2026, with Pune the same year, then Bengaluru and Delhi in 2027. If you'd want to run a Carmina's Curry in one of these cities or another in Goa, read what we expect below and write to us. We pick partners carefully, not quickly.",
+    "image": {
+      "src": "/images/hero-thali.jpg",
+      "alt": "A CaCu bowl. Cafreal chicken on rice. The bowl we'd serve in every Carmina's franchise"
+    }
+  },
+  "why": {
+    "eyebrow": "WHY PARTNER WITH US",
+    "title": "We're not a chain. We're a small outlet looking for four more.",
+    "body": "We don't want fifty branches. We want five great ones. Each run by someone who actually cooks, actually shows up, and actually answers the phone when a regular calls. We'll grow at the speed of finding those people.",
+    "cards": [
+      {
+        "title": "Real recipes, not a manual",
+        "body": "You don't get a 200 page operating manual. You get a two week training in our Verna outlet with Marisa, the recipe binder, and the supplier list. The food in your outlet will taste exactly like ours because we cooked together for two weeks.",
+        "color": "saffron"
+      },
+      {
+        "title": "Fair fee, no inflated royalty",
+        "body": "5% royalty on monthly turnover. No franchise fee inflation. No mandatory marketing fund top up. The numbers are simple and they sit on your outlet wall, not in a contract you can't read.",
+        "color": "yellow"
+      },
+      {
+        "title": "Small format, modest investment",
+        "body": "12 to 20 seats. ₹18 to 30 lakhs to set up an outlet, depending on rent and city. We're not building 80 seat restaurants with valet parking. We're building neighbourhood food shops.",
+        "color": "forest"
+      },
+      {
+        "title": "Marisa visits four times a year",
+        "body": "She comes for two days each visit, eats three meals you cooked, says what's working and what isn't. No branded auditors with clipboards. Just the head cook making sure the curry tastes right.",
+        "color": "saffron"
+      }
+    ]
+  },
+  "numbers": {
+    "title": "What each outlet looks like in numbers.",
+    "items": [
+      {
+        "stat": "5%",
+        "label": "Royalty on monthly turnover. That's it."
+      },
+      {
+        "stat": "₹18 to 30L",
+        "label": "Setup investment, depending on city and rent"
+      },
+      {
+        "stat": "12 to 20",
+        "label": "Seats per outlet. Small by design"
+      },
+      {
+        "stat": "2 weeks",
+        "label": "Training with Marisa in our Verna outlet"
+      }
+    ]
+  },
+  "steps": {
+    "eyebrow": "HOW WE PICK PARTNERS",
+    "title": "Five steps. About six months. No shortcuts.",
+    "items": [
+      {
+        "number": "01",
+        "title": "Send the form",
+        "body": "Fill in the form below. Tell us where you want to open, what you do today, and why this. Don't write a pitch. Just answer the questions."
+      },
+      {
+        "number": "02",
+        "title": "We call within two weeks",
+        "body": "Marisa or Jude will phone you for 30 minutes. We talk about your background, your city, and how serious this is. About one in five calls leads to step three."
+      },
+      {
+        "number": "03",
+        "title": "Come eat with us",
+        "body": "If we both want to keep going, you visit us in Verna for two days. You eat the food, see the outlet, meet the team. We answer every question you have about money, hours, and the bad days."
+      },
+      {
+        "number": "04",
+        "title": "Two weeks of training",
+        "body": "If we sign, you and one cook from your team train with us for two weeks. You'll prep, cook, plate, and clean alongside Marisa. You leave with the recipe binder and a supplier list."
+      },
+      {
+        "number": "05",
+        "title": "We open together",
+        "body": "Marisa flies to your city for the first ten days. She cooks beside you for the soft launch. We don't leave until your Cafreal and Xacuti taste the same as ours."
+      }
+    ]
+  },
+  "expectations": {
+    "title": "What we expect from a franchise partner.",
+    "body": "These aren't preferences. They're the four things we won't compromise on. If any of them is a problem for you, we're probably not the right partner.",
+    "items": [
+      {
+        "title": "You're cooking, not just managing.",
+        "body": "We don't accept franchisees who plan to hire a manager and visit twice a month. The owner has to be at the outlet six days a week, at least for the first eighteen months."
+      },
+      {
+        "title": "You source locally, the way we do.",
+        "body": "Every franchise has to set up real supplier relationships in their city. Fish from a market, coconut from a farm, vegetables from a wholesaler. We help with this in the first month."
+      },
+      {
+        "title": "You price for working people.",
+        "body": "Our menu pricing is not negotiable upward by more than 15% in the first three years. If you can't make the numbers work at our prices in your city, that city isn't right for us."
+      },
+      {
+        "title": "You answer the phone.",
+        "body": "If a regular calls and asks if today's Jackfruit Vindaloo can be made mild, you say yes or no within five minutes. Not 'let me check with management.' That isn't how Carmina's runs."
+      }
+    ]
+  },
+  "faq": {
+    "eyebrow": "QUESTIONS BEFORE YOU APPLY",
+    "title": "What people usually ask.",
+    "items": [
+      {
+        "q": "Can I open one in [city]?",
+        "a": "Mumbai launches in 2026, alongside Pune. Bengaluru and Delhi follow in 2027. We're also opening more outlets across Goa over the same period. We'll consider other cities, but slower. The shortlist for partners is narrow because the recipe and supplier work has to land first in each metro."
+      },
+      {
+        "q": "What is the total investment, end to end?",
+        "a": "₹18 lakhs at the low end (smaller city, taking over an existing food space). ₹30 lakhs at the high end (Mumbai metro, fresh fitout). This includes the franchise fee (₹3 lakhs), outlet equipment, fitout, two months of working capital, and training cost."
+      },
+      {
+        "q": "What does the franchise fee cover?",
+        "a": "The two week training in Verna, the recipe binder, supplier discovery support in your city, the soft launch ten day visit by Marisa, and lifetime use of the brand and recipes. Provided you stay in the partnership."
+      },
+      {
+        "q": "Do you give exclusive territory?",
+        "a": "Yes. Three kilometres around your outlet, no second Carmina's. Beyond that, no exclusivity. If your city can support two outlets after three years, you'll get first right of refusal on the second."
+      },
+      {
+        "q": "What if I've never run a restaurant before?",
+        "a": "Most applicants haven't. That's fine. We'd rather train someone honest from scratch than retrain someone with bad restaurant habits. What matters is that you can cook, you can show up, and you can do hard things for a long time."
+      },
+      {
+        "q": "How long does it take from application to opening?",
+        "a": "Four to seven months, depending on how fast you find a location and how fast we get on the same page. We won't rush. Most of our long term partnerships took six months to start, so we know what's worth waiting for."
+      }
+    ]
+  },
+  "finalCta": {
+    "title": "Ready? Or want to think about it?",
+    "body": "Either way, the form below is the way in. We read every application within five working days.",
+    "primaryCta": {
+      "label": "Fill in the form",
+      "href": "#franchise-form",
+      "variant": "primary"
+    },
+    "secondaryCta": {
+      "label": "Talk to Marisa first",
+      "href": "tel:+918788301957",
+      "variant": "ghost"
+    }
+  }
+}

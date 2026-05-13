@@ -1,0 +1,95 @@
+{
+  "meta": {
+    "title": "Visit, Carmina's Curry",
+    "description": "Find Carmina's Curry locations. Our first outlet is at Verna Industrial Estate, Goa. More locations across India and the Middle East coming soon.",
+    "ogImage": "/images/og-contact.jpg"
+  },
+  "hero": {
+    "eyebrow": "OUR LOCATIONS",
+    "title": "Find a Carmina's Curry.",
+    "subtitle": "Our first outlet is open in Goa. More locations across India and the Middle East are on the way through 2026 and 2027."
+  },
+  "locations": [
+    {
+      "status": "open",
+      "name": "Verna, Goa",
+      "city": "Verna",
+      "country": "Goa, India",
+      "address": "Plot L-89, Phase 2-E",
+      "addressLine2": "Verna Industrial Estate, Verna, Goa 403722",
+      "phone": "+91 87883 01957",
+      "email": "info@carminascurry.com",
+      "hours": [
+        { "day": "Monday", "time": "10:00 AM to 10:00 PM" },
+        { "day": "Tuesday", "time": "10:00 AM to 10:00 PM" },
+        { "day": "Wednesday", "time": "10:00 AM to 10:00 PM" },
+        { "day": "Thursday", "time": "10:00 AM to 10:00 PM" },
+        { "day": "Friday", "time": "10:00 AM to 10:00 PM" },
+        { "day": "Saturday", "time": "10:00 AM to 10:00 PM" },
+        { "day": "Sunday", "time": "10:00 AM to 10:00 PM" }
+      ],
+      "mapEmbedQuery": "Carmina's+Curry+Verna+Industrial+Estate+Goa",
+      "directionsUrl": "https://share.google/OqOzWwzDB8rVPqHCr"
+    },
+    {
+      "status": "coming-soon",
+      "name": "Mumbai",
+      "city": "Mumbai",
+      "country": "Maharashtra, India",
+      "eta": "2026"
+    },
+    {
+      "status": "coming-soon",
+      "name": "Pune",
+      "city": "Pune",
+      "country": "Maharashtra, India",
+      "eta": "2026"
+    },
+    {
+      "status": "coming-soon",
+      "name": "Bengaluru",
+      "city": "Bengaluru",
+      "country": "Karnataka, India",
+      "eta": "2027"
+    },
+    {
+      "status": "coming-soon",
+      "name": "Delhi",
+      "city": "Delhi",
+      "country": "Delhi NCR, India",
+      "eta": "2027"
+    },
+    {
+      "status": "coming-soon",
+      "name": "Other Goa Outlets",
+      "city": "Goa",
+      "country": "Goa, India",
+      "eta": "soon"
+    }
+  ],
+  "faq": {
+    "title": "Before you visit.",
+    "items": [
+      {
+        "q": "What's the best way to reach the outlet?",
+        "a": "WhatsApp. We'll see it faster than email. Phone works during opening hours but the lunch rush is a bad time. For large takeaway orders or anything else that needs a written reply, please use the form below."
+      },
+      {
+        "q": "Is there parking?",
+        "a": "Six car spaces in front of the plot, plenty of two wheeler space along the inside service road. The main Phase 2-E spine has free parking after 6pm."
+      },
+      {
+        "q": "Are you on Google Maps?",
+        "a": "Yes. Search 'Carmina's Curry Verna' or use the map link on the location card. The pin is correct as of this month."
+      },
+      {
+        "q": "Do you do catering?",
+        "a": "Not at this stage. We're a small outlet and our hands are full keeping the shop running every day. For groups, the best option is a large takeaway order placed an hour ahead, picked up from the counter."
+      },
+      {
+        "q": "When will you open in my city?",
+        "a": "If your city is on the coming soon list, we expect to open within the timeline shown on the card. If your city isn't listed and you'd like to bring Carmina's Curry there, see the Franchise page. We pick partners carefully."
+      }
+    ]
+  }
+}

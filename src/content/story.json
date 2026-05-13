@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "title": "Our Story, Carmina's Curry",
+    "description": "How Carmina's Curry started, and the vision behind it. Six Goan masala recipes, served as build your own bowls. Built to keep real Goan cooking alive.",
+    "ogImage": "/images/og-story.jpg"
+  },
+  "hero": {
+    "eyebrow": "OUR STORY",
+    "title": "Built to preserve Goan cooking, one bowl at a time.",
+    "subtitle": "Carmina's Curry has preserved and built an unique portfolio of curries refined over centuries in myriad Goan homes. The vision is simple. Keep the recipes authentic and honest.",
+    "image": {
+      "src": "/images/our-story-hero.jpg",
+      "alt": "Carmina's Curry, our story"
+    }
+  },
+  "chapters": [
+    {
+      "year": "I",
+      "title": "Why we started",
+      "body": "Goa has a long and revered tradition of international trade and cultural integration with a host of global communities. The result -  an extremely rich  and diverse culinary tradition.",
+      "image": {
+        "src": "/images/why-we-started-coconut-climber.png",
+        "alt": "Black and white image of a coconut climber in a Goan palm grove"
+      }
+    },
+    {
+      "year": "II",
+      "title": "Auntie Carmina's recipes",
+      "body": "The six masalas (Cafreal, Xacuti, Ambotik, Vindaloo, Chettinad, Makhani) come from Auntie Carmina's kitchen. Tested and retested at home for the family, then written down so we could replicate them at scale without losing the texture or balance. We didn't simplify any of them to fit a quick service format. The work was to keep them honest while serving them fast.",
+      "image": {
+        "src": "/images/auntie-carminas-recipes.png",
+        "alt": "Black and white image of women grinding spices in a Goan courtyard"
+      }
+    },
+    {
+      "year": "III",
+      "title": "The vision",
+      "body": "To preserve Goan culinary traditions with honesty and integrity. Every Carmina's Curry outlet runs on the same masalas, the same supplier standards, and the same training. Whether you eat in Goa or in a future location, the bowl should taste the way it tastes in Auntie's kitchen. That's the brief. That's the promise.",
+      "image": {
+        "src": "/images/the-vision-goan-waterways.png",
+        "alt": "Black and white image of people mending fishing nets beside Goan waterways"
+      }
+    }
+  ],
+  "finalCta": {
+    "title": "Come eat the food behind the story.",
+    "body": "We're open today. The pots are on the stove. There's a chair waiting.",
+    "primaryCta": {
+      "label": "See the menu",
+      "href": "/menu",
+      "variant": "primary"
+    },
+    "secondaryCta": {
+      "label": "Find an outlet",
+      "href": "/contact",
+      "variant": "ghost"
+    }
+  }
+}
